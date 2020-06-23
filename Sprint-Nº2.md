@@ -13,11 +13,16 @@ Scrums diarios: lunes a viernes de 17:00 a 18:30
 * Issue #3 Alta Ejercicios
 
 # Scrums Diarios
-
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
-* ¿Que hiciste ayer?
-* ¿Que vas a hacer hoy?
-* ¿Algo te impide realizar tu tarea?
+
+* Srum 23/06/2020:
+1.  ¿Que hicimos ayer?
+Ayer intentamos solucionar el problema del menu.
+2. ¿Que vas a hacer hoy?
+solucionar el menu y el alta de profesor
+3. ¿Algo te impide realizar tu tarea?
+hasta el momento no se encontraron dificultades para la tarea a realizar. 
+
 
 # Revisión
 

@@ -23,6 +23,13 @@ solucionar el menu y el alta de profesor
 3. ¿Algo te impide realizar tu tarea?
 hasta el momento no se encontraron dificultades para la tarea a realizar. 
 
+* Srum 25/06/2020:
+1.  ¿Que hicimos ayer?
+Solucionamos los problemas con el menu.
+2. ¿Que vas a hacer hoy?
+finalizar el alta de Profesor y empezar con el alta de Ejercicio
+3. ¿Algo te impide realizar tu tarea?
+Por el momento no se encuentran motivos que impidan realizar las tareas. 
 
 # Revisión
 

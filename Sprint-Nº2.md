@@ -29,6 +29,14 @@ Solucionamos los problemas con el menu.
 2. ¿Que vas a hacer hoy?
 finalizar el alta de Profesor y empezar con el alta de Ejercicio
 3. ¿Algo te impide realizar tu tarea?
+Por el momento no se encuentran motivos que impidan realizar las tareas.
+
+* Srum 30/06/2020:
+1.  ¿Que hicimos ayer?
+Hicimos el alta de ejercicios y los agregamos al menu
+2. ¿Que vas a hacer hoy?
+Corregir nombres de clases
+3. ¿Algo te impide realizar tu tarea?
 Por el momento no se encuentran motivos que impidan realizar las tareas. 
 
 # Revisión

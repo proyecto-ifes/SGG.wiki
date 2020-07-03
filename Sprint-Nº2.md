@@ -15,7 +15,7 @@ Scrums diarios: lunes a viernes de 17:00 a 18:30
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
 
-* Srum 23/06/2020:
+* Scrum 23/06/2020:
 1.  ¿Que hicimos ayer?
 Ayer intentamos solucionar el problema del menu.
 2. ¿Que vas a hacer hoy?
@@ -23,7 +23,7 @@ solucionar el menu y el alta de profesor
 3. ¿Algo te impide realizar tu tarea?
 hasta el momento no se encontraron dificultades para la tarea a realizar. 
 
-* Srum 25/06/2020:
+* Scrum 25/06/2020:
 1.  ¿Que hicimos ayer?
 Solucionamos los problemas con el menu.
 2. ¿Que vas a hacer hoy?
@@ -31,13 +31,21 @@ finalizar el alta de Profesor y empezar con el alta de Ejercicio
 3. ¿Algo te impide realizar tu tarea?
 Por el momento no se encuentran motivos que impidan realizar las tareas.
 
-* Srum 30/06/2020:
+* Scrum 30/06/2020:
 1.  ¿Que hicimos ayer?
 Hicimos el alta de ejercicios y los agregamos al menu
 2. ¿Que vas a hacer hoy?
 Corregir nombres de clases
 3. ¿Algo te impide realizar tu tarea?
 Por el momento no se encuentran motivos que impidan realizar las tareas. 
+
+* Scrum 02/07/2020:
+1.  ¿Que hicimos ayer?
+Corregir nombres de clases
+2. ¿Que vas a hacer hoy?
+realizar revisiones de las propiedades de algunos atributos
+3. ¿Algo te impide realizar tu tarea?
+Por el momento no hemos avanzado mucho por cuestiones personales de los integrantes(parciales y demas).
 
 # Revisión
 

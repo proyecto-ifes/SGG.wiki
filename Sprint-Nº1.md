@@ -27,15 +27,15 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 # Retrospectiva
 
 * Viernes: 19/06/2020
-•	¿Cómo fue el sprint pasado?
+* ¿Cómo fue el sprint pasado?
 El sprint pasado nos presentó ciertas dificultades. Al ser nuestro primer sprint nos encontramos con determinados errores que, hicieron que no podamos llegar a terminar los ítems planteado en tiempo y forma.
-•	¿Qué problemas tuvimos?
+* ¿Qué problemas tuvimos?
 Tuvimos problemas en cuanto a ciertas dependencias y perfiles del framework.
 Además tuvimos problemas para implementar ciertas meta anotaciones relacionadas a los atributos de una clase. 
-•	¿Qué hicimos bien?
+* ¿Qué hicimos bien?
 A pesar de los problemas que tuvimos, logramos solucionarlos. También logramos que se cree el esquema en la base de datos con éxito, utilizando una estrategia para la creación de las tablas. 
 Y logramos hacer la acción para la creación de Socios.
-•	¿Qué queremos mejorar?
+* ¿Qué queremos mejorar?
 Para nuestro próximo sprint queremos mejorar para poder llegar al tiempo acordado. Tomando en cuenta que fue nuestro primer sprint y que no nos faltó mucho para terminar con los ítems, nuestra meta no es difícil de lograr.
-•	¿Qué vamos a hacer para conseguirlo?
+* ¿Qué vamos a hacer para conseguirlo?
 Para realizar el proyecto estamos haciendo reuniones de desarrollo. Pensamos alargar el tiempo de dichas reuniones, así mismo seguir utilizando la misma metodología.

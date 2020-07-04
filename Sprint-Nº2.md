@@ -50,6 +50,8 @@ Por el momento no hemos avanzado mucho por cuestiones personales de los integran
 # Revisión
 
 * Viernes: 03/07/2020
+Logramos el objetivo propuesto en este sprint.
+se hizo una demostración con el cliente (product owner) de lo obtenido hasta el momento. Y aclaro su conformidad con los resultados.
 
 # Retrospectiva
 

@@ -54,3 +54,14 @@ Por el momento no hemos avanzado mucho por cuestiones personales de los integran
 # Retrospectiva
 
 * Viernes: 03/07/2020
+
+1. **¿Cómo fue el sprint pasado?**
+El sprint pasado nos organizamos mejor y logramos cumplir con los issues que nos propusimos
+2. **¿Qué problemas tuvimos?**
+No tuvimos problemas para resolver lo propuesto
+3. **¿Qué hicimos bien?**
+Tuvimos buena comunicación, y una mejor comprensión del framework, lo que llevo a tener un buen desempeño en el sprint
+4. **¿Qué queremos mejorar?**
+Queremos mejorar nuestra organización, para optimizar los tiempos del sprint
+5. **¿Qué vamos a hacer para conseguirlo?**
+Pactar horarios para realizar el sprint y tratar de respetarlos

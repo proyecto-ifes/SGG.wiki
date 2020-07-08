@@ -17,13 +17,19 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 
 * Scrum 07/07/2020:
 1. ¿Que hicimos ayer?
+Creamos parte de la clase Rutina y parte de la clase Pago
 2. ¿Que vas a hacer hoy?
+Tratar de resolver la creacion de rutina y pago
 3. ¿Algo te impide realizar tu tarea?
+Si, las relaciones entre la clase Socio, con las clases Rutina y Pago
 
 * Scrum 09/07/2020:
 1. ¿Que hicimos ayer?
+Seguimos tratando de solucionar las relaciones
 2. ¿Que vas a hacer hoy?
+Ya identificamos las relaciones entre las clases y nos disponemos a implementar la mejor estrategia
 3. ¿Algo te impide realizar tu tarea?
+
 
 * Scrum 14/07/2020:
 1. ¿Que hicimos ayer?

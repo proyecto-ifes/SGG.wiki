@@ -33,8 +33,11 @@ Ya identificamos las relaciones entre las clases y nos disponemos a implementar 
 
 * Scrum 14/07/2020:
 1. ¿Que hicimos ayer?
+Ayer intentamos mostrar los objetos que están en relación, necesitamos que al hacer el alta de un pago se muestren los socios a los cuales se les puede asignar dicho pago. 
 2. ¿Que vas a hacer hoy?
+Hoy identificamos que la carga tiene que ser a la inversa. En un socio determinado, el sistema nos debe permitir cargar un pago, el cual ya se encontraría en relacionado con ese socio. Eso es lo que nos disponemos a hacer hoy.
 3. ¿Algo te impide realizar tu tarea?
+Por ahora lo que nos impide realizar la tarea, es que, nos falta ver bien la implementación de la acción para agregar el pago.
 
 * Scrum 16/07/2020:
 1. ¿Que hicimos ayer?

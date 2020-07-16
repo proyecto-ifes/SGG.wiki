@@ -28,7 +28,7 @@ Si, las relaciones entre la clase Socio, con las clases Rutina y Pago
 Seguimos tratando de solucionar las relaciones
 2. ¿Que vas a hacer hoy?
 Ya identificamos las relaciones entre las clases y nos disponemos a implementar la mejor estrategia
-3. ¿Algo te impide realizar tu tarea?
+3. ¿Algo te impide realizar tu tarea? No sabemos como hacer la carga con objetos relacionados
 
 
 * Scrum 14/07/2020:
@@ -40,9 +40,9 @@ Hoy identificamos que la carga tiene que ser a la inversa. En un socio determina
 Por ahora lo que nos impide realizar la tarea, es que, nos falta ver bien la implementación de la acción para agregar el pago.
 
 * Scrum 16/07/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Logramos cargar un pago relacionado a un socio
+2. ¿Que vas a hacer hoy? Cargar una rutina relacionada un socio y un ejercicio relacionado a una rutina
+3. ¿Algo te impide realizar tu tarea? Por el momento nada nos impide realizar la tarea
 
 # Revisión
 * Viernes: 17/07/2020

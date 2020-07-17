@@ -1,0 +1,53 @@
+Reunión de Planificación: Viernes 17/07/2020
+
+Inicio del Sprint: 20/07/2020
+
+Fin del Sprint: 31/07/2020
+
+Scrums diarios: martes y jueves 17:00hs
+
+# [Milestone (Sprint Nº4)](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/4)
+
+* Issue #7 Modificación Profesores
+* Issue #8 Modificacion Ejercicios
+* Issue #9 Modificación Rutinas
+* Issue #10 Baja Socios
+
+# Scrums Diarios
+Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
+
+* Scrum 21/07/2020:
+1. ¿Que hicimos ayer?
+2. ¿Que vas a hacer hoy?
+3. ¿Algo te impide realizar tu tarea?
+
+* Scrum 23/07/2020:
+1. ¿Que hicimos ayer?
+2. ¿Que vas a hacer hoy?
+3. ¿Algo te impide realizar tu tarea? No sabemos como hacer la carga con objetos relacionados
+
+* Scrum 28/07/2020:
+1. ¿Que hicimos ayer? 
+2. ¿Que vas a hacer hoy?
+3. ¿Algo te impide realizar tu tarea?
+
+* Scrum 30/07/2020:
+1. ¿Que hicimos ayer?
+2. ¿Que vas a hacer hoy?
+3. ¿Algo te impide realizar tu tarea?
+
+# Revisión
+* Viernes: 31/07/2020
+
+# Retrospectiva
+
+* Viernes: 31/07/2020
+1. **¿Cómo fue el sprint pasado?**
+
+2. **¿Qué problemas tuvimos?**
+
+3. **¿Qué hicimos bien?** 
+
+4. **¿Qué queremos mejorar?**
+
+5. **¿Qué vamos a hacer para conseguirlo?** 

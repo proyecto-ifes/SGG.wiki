@@ -46,16 +46,22 @@ Por ahora lo que nos impide realizar la tarea, es que, nos falta ver bien la imp
 
 # Revisión
 * Viernes: 17/07/2020
+Logramos cumplir con las issues propuestas. Se hizo una demostración con el cliente (product owner) de los avances de este sprint, y esta satisfecho con los resultados. 
 
 # Retrospectiva
 
 * Viernes: 17/07/2020
 1. **¿Cómo fue el sprint pasado?**
+Tuvimos muchos problemas al inicio de el sprint. Llegando al final de la segunda semana logramos encontrar las soluciones, que nos permitieron completar el objetivo propuesto.
 
 2. **¿Qué problemas tuvimos?**
+Tuvimos problemas en cuanto al desconocimiento para crear objetos relacionados.
 
 3. **¿Qué hicimos bien?**
+Lo que hicimos bien fue, tener una buena investigación del tema desconocido. Y ademas una buena comunicación por parte de los desarrolladores. 
 
 4. **¿Qué queremos mejorar?**
+Por ahora no hay algo puntual que queramos mejorar en cuanto al desarrollo del sprint.
 
 5. **¿Qué vamos a hacer para conseguirlo?**
+Por el momento nada, porque no hay algo que queramos mejorar. 

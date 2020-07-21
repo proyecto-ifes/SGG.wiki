@@ -17,9 +17,9 @@ Scrums diarios: martes y jueves 17:00hs
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
 
 * Scrum 21/07/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Completamos la modificacion de profesores, ejercicios y rutinas
+2. ¿Que vas a hacer hoy? Comenzar a trabajar en la baja de socios
+3. ¿Algo te impide realizar tu tarea? Nada por el momento
 
 * Scrum 23/07/2020:
 1. ¿Que hicimos ayer?

@@ -22,9 +22,9 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 3. ¿Algo te impide realizar tu tarea? Nada por el momento
 
 * Scrum 23/07/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea? No sabemos como hacer la carga con objetos relacionados
+1. ¿Que hicimos ayer? Se agrego la baja de socios, se cambiaron los atributos de estado por un enumerador y se agregaron iconos a los botones de carga
+2. ¿Que vas a hacer hoy? Agregar iconos a las vistas
+3. ¿Algo te impide realizar tu tarea? Por el momento nada nos impide realizar lo propuesto
 
 * Scrum 28/07/2020:
 1. ¿Que hicimos ayer? 

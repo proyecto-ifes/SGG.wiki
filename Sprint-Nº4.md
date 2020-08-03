@@ -27,27 +27,28 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 3. ¿Algo te impide realizar tu tarea? Por el momento nada nos impide realizar lo propuesto
 
 * Scrum 28/07/2020:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Se agregaron los iconos a las vistas
+2. ¿Que vas a hacer hoy? Solucionar un problema en el layout
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar la tarea en este momento
 
 * Scrum 30/07/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Se logro solucionar el problema del layout
+2. ¿Que vas a hacer hoy? Investigar para los sprints siguientes
+3. ¿Algo te impide realizar tu tarea? Nada por el momento
 
 # Revisión
-* Viernes: 31/07/2020
+* Viernes: 31/07/2020 Se completo el sprint cumpliendo con las issues y se realizo la demostración al cliente, quien quedo conforme con los resultados
 
 # Retrospectiva
 
 * Viernes: 31/07/2020
 1. **¿Cómo fue el sprint pasado?**
-
+Completamos el sprint de forma satisfactoria, llevando a cabo todos los objetivos propuestos
 2. **¿Qué problemas tuvimos?**
-
+No tuvimos problemas durante el desarrollo del sprint
 3. **¿Qué hicimos bien?** 
-
+Seguimos teniendo buena comunicación y un buen trabajo en equipo
 4. **¿Qué queremos mejorar?**
-
+Por el momento no tenemos nada que queramos mejorar
 5. **¿Qué vamos a hacer para conseguirlo?** 
+No vamos a hacer nada, por que no tenemos planeado realizar mejoras

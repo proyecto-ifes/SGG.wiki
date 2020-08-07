@@ -2,7 +2,7 @@ Reunión de Planificación: Domingo 02/08/2020
 
 Inicio del Sprint: 03/08/2020
 
-Fin del Sprint: 09/07/2020
+Fin del Sprint: 07/07/2020
 
 Scrums diarios: martes y jueves 17:00hs
 
@@ -34,13 +34,13 @@ La busqueda de Socio, en el sistema se tiene que poder buscar un socio por Dni o
 Nada hasta el momento.
 
 # Revisión
-* Domingo: 09/08/2020 
+* Viernes: 07/08/2020 Se completo el sprint cumpliendo con las issues
 
 # Retrospectiva
 
-* Domingo: 09/08/2020 
-1. **¿Cómo fue el sprint pasado?**
-2. **¿Qué problemas tuvimos?**
-3. **¿Qué hicimos bien?** 
-4. **¿Qué queremos mejorar?**
-5. **¿Qué vamos a hacer para conseguirlo?** 
+* Viernes: 07/08/2020 
+1. **¿Cómo fue el sprint pasado?** Elegimos realizar un sprint más corto y logramos cumplir con todos los objetivos propuestos en el mismo
+2. **¿Qué problemas tuvimos?** Pudimos desarrollar el sprint sin problemas
+3. **¿Qué hicimos bien?** Buena comunicacion y buen trabajo en equipo 
+4. **¿Qué queremos mejorar?** --
+5. **¿Qué vamos a hacer para conseguirlo?** --

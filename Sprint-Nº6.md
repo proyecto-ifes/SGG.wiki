@@ -17,13 +17,19 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 
 * Scrum 11/08/2020:
 1. ¿Que hicimos ayer?
+Se comenzó con la búsqueda de profesores. Se acordó realizar dos búsquedas por Dni y por apellido.
 2. ¿Que vas a hacer hoy?
+Seguir con las búsquedas de profesor.
 3. ¿Algo te impide realizar tu tarea?
+Por el momento nada nos impide realizar las tareas.
 
 * Scrum 13/08/2020:
 1. ¿Que hicimos ayer?
+Se finalizaron las búsquedas de profesor.
 2. ¿Que vas a hacer hoy?
+Comenzar con la búsqueda de pagos.
 3. ¿Algo te impide realizar tu tarea?
+Tenemos que resolver el criterio por el cual se van a buscar los pagos. 
 
 * Scrum 18/08/2020:
 1. ¿Que hicimos ayer?

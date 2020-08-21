@@ -32,23 +32,24 @@ Comenzar con la búsqueda de pagos.
 Tenemos que resolver el criterio por el cual se van a buscar los pagos. 
 
 * Scrum 18/08/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Se resolvió la búsqueda de los pagos
+2. ¿Que vas a hacer hoy? Hacer las correcciones en la asistencia
+3. ¿Algo te impide realizar tu tarea? Nada por el momento
 
 * Scrum 20/08/2020:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Se realizo la corrección de la asistencia
+2. ¿Que vas a hacer hoy? Refactorizar el codigo
+3. ¿Algo te impide realizar tu tarea? No, por el momento nada nos impide realizar nuestras tareas
 
 # Revisión
-* Viernes: 21/08/2020 
+* Viernes: 21/08/2020
+Se completo el sprint cumpliendo con las issues propuestas y el cliente estuvo conforme con el resultado al mostrarle lo desarrollado hasta el momento
 
 # Retrospectiva
 
 * Viernes: 21/08/2020
-1. **¿Cómo fue el sprint pasado?**
-2. **¿Qué problemas tuvimos?**
-3. **¿Qué hicimos bien?** 
-4. **¿Qué queremos mejorar?**
-5. **¿Qué vamos a hacer para conseguirlo?** 
+1. **¿Cómo fue el sprint pasado?** Se completaron los objetivos propuestos durante el sprint
+2. **¿Qué problemas tuvimos?** Tuvimos que investigar para solucionar como se iban a buscar los pagos
+3. **¿Qué hicimos bien?** Seguimos resaltando la buena comunicación y buen trabajo en equipo
+4. **¿Qué queremos mejorar?** --
+5. **¿Qué vamos a hacer para conseguirlo?** -- 

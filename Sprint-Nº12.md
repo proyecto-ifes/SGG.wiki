@@ -20,9 +20,9 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar la tarea
 
 * Scrum 11/11/2020:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy? 
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Creamos el componente Meta
+2. ¿Que vas a hacer hoy? Vamos a mostrar las metas de un socio y los objeticos que tenga dicha meta
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar la tarea
 
 # Revisión
 * Viernes: 13/11/2020
@@ -30,8 +30,8 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 # Retrospectiva
 
 * Viernes: 13/11/2020
-1. **¿Cómo fue el sprint pasado?** 
-2. **¿Qué problemas tuvimos?**
-3. **¿Qué hicimos bien?**
-4. **¿Qué queremos mejorar?** 
-5. **¿Qué vamos a hacer para conseguirlo?** 
+1. **¿Cómo fue el sprint pasado?** Bien,  logramos cumplir con los objetivos propuestos.
+2. **¿Qué problemas tuvimos?** No, solo tuvimos que cambiar de directorio el proyecto de la app movil. Pero no nos genero inconveniente. 
+3. **¿Qué hicimos bien?** Administramos bien el tiempo que tuvimos disponible para programar. 
+4. **¿Qué queremos mejorar?** --
+5. **¿Qué vamos a hacer para conseguirlo?** --

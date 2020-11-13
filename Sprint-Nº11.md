@@ -8,7 +8,7 @@ Scrums diarios: martes y jueves 17:00hs
 
 # [Milestone (Sprint Nº11)](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/11)
 
-* Issue #8 Creacion de componente Socio
+* Issue #39 Creacion de componente Socio
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

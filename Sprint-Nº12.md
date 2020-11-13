@@ -8,8 +8,8 @@ Scrums diarios: Miércoles 17:00hs
 
 # [Milestone (Sprint Nº12)](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/12)
 
-* Issue #4 Creación de componente Rutina
-* Issue #5 Creación de componente Meta
+* Issue #40 Creación de componente Rutina
+* Issue #41 Creación de componente Meta
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

@@ -10,6 +10,7 @@ Scrums diarios: Miércoles 17:00hs
 
 * Issue #42 Creación de componente Asistencia
 * Issue #43 Creación de componente Pago
+* Issue #44 Reportes
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

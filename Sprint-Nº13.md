@@ -16,14 +16,14 @@ Scrums diarios: Miércoles 17:00hs
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
 
 * Scrum 18/11/2020:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea? 
+1. ¿Que hicimos ayer? Se avanzo con la creacion del componente asistencia y los reportes
+2. ¿Que vas a hacer hoy? Se continuara con el componente asistencia y los reportes
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar nuestra tarea
 
 * Scrum 25/11/2020:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy? 
-3. ¿Algo te impide realizar tu tarea? 
+1. ¿Que hicimos ayer? Se completo la creacion de reportes y la creacion del componente asistencia
+2. ¿Que vas a hacer hoy? Comenzaremos con la creacion del componente pago
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar nuestras tareas
 
 # Revisión
 * Viernes: 27/11/2020

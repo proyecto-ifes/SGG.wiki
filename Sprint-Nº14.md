@@ -6,12 +6,13 @@ Fin del Sprint: 22/01/2021
 
 Scrums diarios: Miércoles 17:00hs
 
-# [Milestone (Sprint Nº1)4](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/14)
+# [Milestone (Sprint Nº14)](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/14)
 
 * Issue #45 Validaciones
 * Issue #47 Editar Mis Datos
 * Issue #48 Añadir Metas
 * Issue #50 Reporte Pagos
+* Issue #51 Crear login
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

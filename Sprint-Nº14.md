@@ -11,6 +11,7 @@ Scrums diarios: Miércoles 17:00hs
 * Issue #45 Validaciones
 * Issue #47 Editar Mis Datos
 * Issue #48 Añadir Metas
+* Issue #50 Reporte Pagos
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

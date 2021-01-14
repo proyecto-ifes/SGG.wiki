@@ -18,9 +18,9 @@ Scrums diarios: Miércoles 17:00hs
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
 
 * Scrum 13/01/2021:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy? 
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Se agrega el poder editar los datos y añadir metas
+2. ¿Que vas a hacer hoy? Agregar reportes de pagos por mes y validaciones
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar nuestra tarea
 
 * Scrum 20/01/2021:
 1. ¿Que hicimos ayer? 

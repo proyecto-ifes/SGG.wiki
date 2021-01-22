@@ -13,6 +13,7 @@ Scrums diarios: Miércoles 17:00hs
 * Issue #48 Añadir Metas
 * Issue #50 Reporte Pagos
 * Issue #51 Crear login
+* Issue #33 Usuarios
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
@@ -23,9 +24,9 @@ Se acordó que de forma intercalada los integrantes realizaran las tres pregunta
 3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar nuestra tarea
 
 * Scrum 20/01/2021:
-1. ¿Que hicimos ayer? 
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+1. ¿Que hicimos ayer? Crear el login de usuarios para la aplicacion movil
+2. ¿Que vas a hacer hoy? Refactorizacion de codigo
+3. ¿Algo te impide realizar tu tarea? Nada nos impide realizar nuestra tarea
 
 # Revisión
 * Viernes: 22/01/2021

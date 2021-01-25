@@ -1,4 +1,4 @@
-Reunión de Planificación: Lunes 16/01/2020
+Reunión de Planificación: Lunes 11/01/2020
 
 Inicio del Sprint: 11/01/2021
 

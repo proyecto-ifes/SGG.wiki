@@ -8,7 +8,7 @@ Scrums diarios: Miércoles 17:00hs
 
 # [Milestone (Sprint Nº15)](https://github.com/proyecto-ifes/proyecto-gimnasio/milestone/15)
 
-* Issue #
+* Issue #52 Consumo de usuarios desde Ionic
 
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:

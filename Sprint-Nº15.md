@@ -13,10 +13,10 @@ Scrums diarios: Miércoles 17:00hs
 # Scrums Diarios
 Se acordó que de forma intercalada los integrantes realizaran las tres preguntas:
 
-* Scrum 13/01/2021:
-1. ¿Que hicimos ayer?
-2. ¿Que vas a hacer hoy?
-3. ¿Algo te impide realizar tu tarea?
+* Scrum 27/01/2021:
+1. ¿Que hicimos ayer? Ayer comenzamos con las modificaciones para los consumos de datos en ionic.
+2. ¿Que vas a hacer hoy? Terminar la issue #52.
+3. ¿Algo te impide realizar tu tarea? Por el momento no hay algo que nos impida realizar la tarea propuesta. 
 
 # Revisión
 * Viernes: 29/01/2021
